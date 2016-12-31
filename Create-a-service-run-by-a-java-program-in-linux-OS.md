@@ -8,8 +8,7 @@ Intructions:
     6.Test that it restarts ex. sudo service mytestserv restart
 
 
-Code
-#!/bin/sh
+`#!/bin/sh
 SERVICE_NAME=MyService
 PATH_TO_JAR=/usr/local/MyProject/MyJar.jar
 PID_PATH_NAME=/tmp/MyService-pid
@@ -50,4 +49,4 @@ case $1 in
             echo "$SERVICE_NAME is not running ..."
         fi
     ;;
-esac
+esac`
